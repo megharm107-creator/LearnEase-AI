@@ -1,0 +1,23 @@
+# ──────────────────────────────────────────────
+# LearnEase AI — Python Dependencies
+# ──────────────────────────────────────────────
+# Install with:  pip install -r requirements.txt
+
+# Web framework
+streamlit>=1.35.0
+
+# PDF text extraction (pure Python, no system binaries needed)
+pypdf>=4.2.0
+
+# HTTP client for IBM watsonx Orchestrate API calls
+requests>=2.31.0
+
+# .env file loading
+python-dotenv>=1.0.1
+
+# ──────────────────────────────────────────────
+# Optional / Development
+# ──────────────────────────────────────────────
+# Uncomment if you want to use the official IBM Python SDK instead of raw HTTP:
+# ibm-watson>=8.1.0
+# ibm-cloud-sdk-core>=3.20.3
