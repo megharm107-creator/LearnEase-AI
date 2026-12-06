@@ -578,7 +578,7 @@ if PAGE == "Home":
     st.markdown(
         """
         <div class="hero">
-            <h1>Welcome to LearnEase AI 👋</h1>
+            <h1>Welcome to LearnEase AI 🎓</h1>
             <p>Your personal AI study companion. Learn concepts, ask questions,
             practise quizzes and revise smarter.</p>
         </div>
